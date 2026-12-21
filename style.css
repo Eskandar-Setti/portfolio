@@ -273,14 +273,15 @@ nav a:hover {
     color: var(--text);
 }
 
-.site-note {
-    margin-top: 40px;
+/* ================= PROJEKT ================= */
+
+.project {
     padding: 28px 32px;
     background: var(--blue-light);
     border-radius: 12px;
 }
 
-.site-note p {
+.project p {
     max-width: 46em;
     margin: 8px 0 12px;
 }
@@ -436,7 +437,7 @@ footer {
         gap: 32px;
     }
 
-    .site-note {
+    .project {
         padding: 24px 20px;
     }
 

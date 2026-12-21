@@ -1,6 +1,6 @@
 # Portfolio von Eskandar Setti
 
-Persönliche Bewerbungswebsite für eine Ausbildung zum Fachinformatiker in Deutschland.
+Persönliche Bewerbungswebsite für eine Ausbildung zum Fachinformatiker in Deutschland. Eigenes Webprojekt von Eskandar Setti mit HTML, CSS und JavaScript.
 
 **Live:** https://eskandar-setti.github.io/portfolio/
 
@@ -11,6 +11,7 @@ Persönliche Bewerbungswebsite für eine Ausbildung zum Fachinformatiker in Deut
 | Start | Ziel, kurze Vorstellung, Lebenslauf als PDF |
 | Über mich | Werdegang und Eckdaten |
 | Kenntnisse | IT, Berufsalltag, Sprachen |
+| Projekt | Diese Website, mit Link zum Code |
 | Zertifikate | Cisco, Goethe-Institut, telc, Coursera und Udemy, jeweils mit PDF |
 | Berufserfahrung | Aufgaben bei Casanova System und Electro Setti, Praktika |
 | Bildung und Engagement | Studium, Abitur, Junior Chamber International |
