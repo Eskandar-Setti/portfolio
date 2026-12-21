@@ -1,39 +1,29 @@
-// Année automatique dans le footer
-const footer = document.querySelector("footer p");
+// 1. Aktuelles Jahr im Footer anzeigen
+document.getElementById("year").textContent = new Date().getFullYear();
 
-footer.innerHTML =
-`© ${new Date().getFullYear()} Eskander Setti | Built with HTML, CSS & JavaScript`;
-
-// Animation de la navbar au scroll
-window.addEventListener("scroll", () => {
-
-    const header = document.querySelector("header");
-
-    if(window.scrollY > 50){
-
-        header.style.boxShadow = "0 10px 30px rgba(0,0,0,.1)";
-        header.style.background = "rgba(255,255,255,.95)";
-        header.style.backdropFilter = "blur(12px)";
-
-    }else{
-
-        header.style.boxShadow = "0 5px 20px rgba(0,0,0,.05)";
-        header.style.background = "#fff";
-        header.style.backdropFilter = "none";
-
-    }
-
-});
+// 2. Menü auf kleinen Bildschirmen öffnen und schließen
 const menuToggle = document.getElementById("menu-toggle");
 const navMenu = document.getElementById("nav-menu");
 
+function setMenu(open) {
+    navMenu.classList.toggle("open", open);
+    // aria-expanded sagt Screenreadern, ob das Menü offen ist
+    menuToggle.setAttribute("aria-expanded", open);
+}
+
 menuToggle.addEventListener("click", () => {
-    navMenu.classList.toggle("active");
+    setMenu(!navMenu.classList.contains("open"));
 });
 
-// Close menu after clicking a link
-document.querySelectorAll("#nav-menu a").forEach(link => {
-    link.addEventListener("click", () => {
-        navMenu.classList.remove("active");
-    });
+// Nach dem Klick auf einen Link schließt sich das Menü wieder
+navMenu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => setMenu(false));
+});
+
+// Die Escape-Taste schließt das Menü ebenfalls
+document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && navMenu.classList.contains("open")) {
+        setMenu(false);
+        menuToggle.focus();
+    }
 });

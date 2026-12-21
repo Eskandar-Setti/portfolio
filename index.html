@@ -2,991 +2,313 @@
 <html lang="de">
 
 <head>
-
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Eskandar Setti | Portfolio</title>
+    <title>Eskandar Setti | Bewerber für eine Ausbildung zum Fachinformatiker</title>
+    <meta name="description" content="Portfolio von Eskandar Setti: Bewerber für eine Ausbildung zum Fachinformatiker in Deutschland. IT-Kenntnisse, Zertifikate, Berufserfahrung und Kontakt.">
 
-    <meta name="description"
-        content="Portfolio von Eskander Setti – Angehender Ausbildung und Berufseinsteiger.">
+    <!-- Vorschau, wenn der Link in E-Mails oder auf LinkedIn geteilt wird -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Eskandar Setti | Bewerber für eine Ausbildung zum Fachinformatiker">
+    <meta property="og:description" content="IT-Kenntnisse, Zertifikate, Berufserfahrung und Kontakt.">
+    <meta property="og:url" content="https://eskandar-setti.github.io/portfolio/">
+    <meta property="og:image" content="https://eskandar-setti.github.io/portfolio/images/eskandar-setti.jpg">
+    <meta property="og:locale" content="de_DE">
 
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
-
-    <link rel="icon" href="images/favicon.png">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-    <!-- ================= HEADER ================= -->
+    <!-- Icons: Font Awesome Free 6.5.2 (CC BY 4.0), https://fontawesome.com/license/free -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+        <symbol id="icon-github" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></symbol>
+        <symbol id="icon-envelope" viewBox="0 0 512 512"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 512 512"><path d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32V274.7l-73.4-73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l128-128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L288 274.7V32zM64 352c-35.3 0-64 28.7-64 64v32c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V416c0-35.3-28.7-64-64-64H346.5l-45.3 45.3c-25 25-65.5 25-90.5 0L165.5 352H64zm368 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></symbol>
+    </svg>
 
-   <header>
+    <header class="site-header">
+        <a class="logo" href="#start">Eskandar Setti</a>
 
-    <div class="logo">
-        <span>Eskandar</span>
-    </div>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menü</button>
 
-    <button class="menu-toggle" id="menu-toggle">
-        ☰
-    </button>
+        <nav id="nav-menu" aria-label="Hauptnavigation">
+            <ul>
+                <li><a href="#ueber-mich">Über mich</a></li>
+                <li><a href="#kenntnisse">Kenntnisse</a></li>
+                <li><a href="#projekt">Projekt</a></li>
+                <li><a href="#zertifikate">Zertifikate</a></li>
+                <li><a href="#erfahrung">Erfahrung</a></li>
+                <li><a href="#bildung">Bildung</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <nav id="nav-menu">
+    <main id="main">
 
-        <ul>
-            <li><a href="#home">Startseite</a></li>
-            <li><a href="#about">Über mich</a></li>
-            <li><a href="#certificates">Zertifikate</a></li>
-            <li><a href="#skills">Kompetenzen</a></li>
-            <li><a href="#experience">Berufserfahrung</a></li>
-            <li><a href="#education">Ausbildung</a></li>
-            <li><a href="#contact">Kontakt</a></li>
-        </ul>
-
-    </nav>
-
-</header>
-    <!-- ================= HERO ================= -->
-
-    <section class="hero" id="home">
-
-        <div class="hero-text">
-
-            <span class="hello">
-
-                Hallo, ich bin
-
-            </span>
-
-            <h1>
-
-                Eskandar Setti
-
-            </h1>
-
-<h2>Unternehmer  • Berufseinsteiger</h2>
-
-<p>
-Vielseitige Praxiserfahrung, unternehmerisches Denken
-und große Motivation für eine Ausbildung in Deutschland.
-</p>
-
-            <div class="buttons">
-
-                <a href="files/cv.pdf"
-
-                    class="btn"
-
-                    download>
-
-                    <i class="fa-solid fa-download"></i>
-
-                    Lebenslauf
-
-                </a>
-
-                <a href="#experience"
-
-                    class="btn-outline">
-
-                    Berufserfahrung
-
-                </a>
-
+        <!-- ================= START ================= -->
+        <section class="hero" id="start">
+            <div class="hero-text">
+                <h1>Eskandar Setti</h1>
+                <p class="hero-goal">Bewerber für eine Ausbildung zum Fachinformatiker</p>
+                <p class="hero-intro">
+                    Ich bringe Berufserfahrung aus Logistik und Kundenbetreuung mit, leite ein eigenes
+                    Unternehmen und bilde mich in der IT selbstständig weiter. Jetzt möchte ich den Beruf
+                    in Deutschland von Grund auf lernen.
+                </p>
+                <div class="buttons">
+                    <a class="btn btn-primary" href="files/cv.pdf" download="Lebenslauf_Eskandar_Setti.pdf"><svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg> Lebenslauf (PDF)</a>
+                    <a class="btn btn-secondary" href="#kontakt">Kontakt aufnehmen</a>
+                </div>
             </div>
+            <img class="hero-image" src="images/eskandar-setti.jpg" width="330" height="374" alt="Porträt von Eskandar Setti">
+        </section>
 
-            <div class="hero-social">
-
-                <a href="https://github.com/eskandersetti-arch"
-
-                    target="_blank">
-
-                    <i class="fab fa-github"></i>
-
-                </a>
-
-                <a href="https://www.linkedin.com/in/eskandar-setti-809524422/"
-
-                    target="_blank">
-
-                    <i class="fab fa-linkedin"></i>
-
-                </a>
-
-                <a href="mailto:eskandarsetti@gmail.com">
-
-                    <i class="fa-solid fa-envelope"></i>
-
-                </a>
-
-                <a href="https://wa.me/21653308760">
-
-                    <i class="fab fa-whatsapp"></i>
-
-                </a>
-
-            </div>
-
-        </div>
-
-        <div class="hero-image">
-
-            <img src="images/me.png"
-
-                alt="Eskander Setti">
-
-        </div>
-
-    </section>
-
-    <!-- ================= DEUTSCHZERTIFIKATE ================= -->
-
-<!-- ================= CERTIFICATES ================= -->
-
-<section class="certificates" id="certificates">
-
-    <h2 class="section-title">
-        Zertifikate
-    </h2>
-
-    <p class="section-description">
-        Hier finden Sie meine Sprachzertifikate sowie internationale
-        Weiterbildungszertifikate. Klicken Sie auf "Zertifikat herunterladen",
-        um das vollständige Dokument anzusehen.
-    </p>
-
-    <div class="certificate-container">
-
-        <!-- Deutsch B1 -->
-        <div class="certificate-card">
-
-            <img src="images/certificates/b1.png"
-                 alt="Deutsch B1">
-
-            <h3>Deutsch B1</h3>
-
-            <p>Sprachzertifikat</p>
-
-             <a href="files/B1.pdf"
-               download
-               class="download-link">
-                <i class="fa-solid fa-download"></i>
-                Zertifikat herunterladen
-            </a>
-
-        </div>
-
-        <!-- Deutsch B2 -->
-        <div class="certificate-card">
-
-            <img src="images/certificates/b2.png"
-                 alt="Deutsch B2">
-
-            <h3>Deutsch B2</h3>
-
-            <p>Sprachzertifikat</p>
-
-            <a href="files/B2.pdf"
-               download
-               class="download-link">
-                <i class="fa-solid fa-download"></i>
-                Zertifikat herunterladen
-            </a>
-
-        </div>
-
-        <!-- Business Analysis -->
-        <div class="certificate-card">
-
-            <img src="images/certificates//Business.png"
-                 alt="Business Analysis & Process Management">
-
-            <h3>Business Analysis & Process Management</h3>
-
-            <p>Internationale Online-Zertifizierung</p>
-
-            <a href="files/Business Analysis & Process Management.pdf"
-               download
-               class="download-link">
-                <i class="fa-solid fa-download"></i>
-                Zertifikat herunterladen
-            </a>
-
-        </div>
-
-        <!-- HubSpot -->
-        <div class="certificate-card">
-
-            <img src="images/certificates/crm.png"
-                 alt="CRM with HubSpot">
-
-            <h3>CRM with HubSpot</h3>
-
-            <p>Internationale Online-Zertifizierung</p>
-
-            <a href="files/CRM with HubSpot.pdf"
-               download
-               class="download-link">
-                <i class="fa-solid fa-download"></i>
-                Zertifikat herunterladen
-            </a>
-
-        </div>
-
-        <!-- Conflict -->
-        <div class="certificate-card">
-
-            <img src="images/certificates/Vision.png"
-                 alt="From Conflict to Vision">
-
-            <h3>From Conflict to Vision</h3>
-
-            <p>Internationale Online-Zertifizierung</p>
-
-            <a href="files/From Conflict to vision.pdf"
-               download
-               class="download-link">
-                <i class="fa-solid fa-download"></i>
-                Zertifikat herunterladen
-            </a>
-
-        </div>
-
-        <!-- Operating Systems -->
-        <div class="certificate-card">
-
-            <img src="images/certificates/Cisco.png"
-                 alt="Operating Systems Basics">
-
-            <h3>Operating Systems Basics</h3>
-
-            <p>Internationale Online-Zertifizierung</p>
-
-            <a href="files/Operating Systems Basics.pdf"
-               download
-               class="download-link">
-                <i class="fa-solid fa-download"></i>
-                Zertifikat herunterladen
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
         <!-- ================= ÜBER MICH ================= -->
+        <section id="ueber-mich">
+            <h2>Über mich</h2>
+            <div class="about">
+                <div class="about-text">
+                    <p>
+                        Technik interessiert mich seit der Schulzeit, mein Abitur habe ich in der Fachrichtung
+                        Technik gemacht. Nach dem ersten Studienjahr in Betriebswirtschaftslehre bin ich
+                        ins Berufsleben gewechselt. Seit 2023 koordiniere ich die Logistik in unserem
+                        Familienunternehmen, seit 2024 leite ich zusätzlich Casanova System.
+                    </p>
+                    <p>
+                        Das Interesse an Programmierung und am Lösen technischer Probleme ist geblieben.
+                        Deutsch habe ich mir selbst beigebracht, und mein IT-Wissen erweitere ich mit
+                        Onlinekursen. In der Ausbildung möchte ich Softwareentwicklung
+                        und Systemadministration in der Praxis lernen.
+                    </p>
+                </div>
+                <dl class="facts">
+                    <div><dt>Ziel</dt><dd>Ausbildung zum Fachinformatiker in Deutschland</dd></div>
+                    <div><dt>Deutsch</dt><dd>B1-Zertifikat (telc), B2-Module Lesen, Hören und Sprechen (Goethe-Institut)</dd></div>
+                    <div><dt>Schulabschluss</dt><dd>Abitur, Fachrichtung Technik</dd></div>
+                    <div><dt>Wohnort</dt><dd>Nabeul, Tunesien</dd></div>
+                </dl>
+            </div>
+        </section>
 
-    <section class="about" id="about">
+        <!-- ================= KENNTNISSE ================= -->
+        <section id="kenntnisse">
+            <h2>Kenntnisse</h2>
+            <div class="skills">
+                <div>
+                    <h3>IT</h3>
+                    <ul class="skill-list">
+                        <li><strong>Web</strong> HTML5, CSS3, JavaScript</li>
+                        <li><strong>Werkzeuge</strong> Git, GitHub, Visual Studio Code</li>
+                        <li><strong>Betriebssysteme</strong> Windows, Kurs „Operating Systems Basics“ der Cisco Networking Academy</li>
+                        <li><strong>Netzwerke</strong> Grundlagen</li>
+                        <li><strong>Büroanwendungen</strong> Microsoft Office</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Aus dem Berufsalltag</h3>
+                    <ul class="skill-list">
+                        <li><strong>Kundenbetreuung</strong> Kunden betreuen, mit Lieferanten und Partnern kommunizieren</li>
+                        <li><strong>Organisation</strong> Lager, Bestände und Lieferungen koordinieren</li>
+                        <li><strong>Verantwortung</strong> ein eigenes Unternehmen leiten</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Sprachen</h3>
+                    <ul class="skill-list">
+                        <li><strong>Arabisch</strong> Muttersprache</li>
+                        <li><strong>Englisch</strong> C1</li>
+                        <li><strong>Deutsch</strong> B2 (Lesen, Hören, Sprechen)</li>
+                        <li><strong>Französisch</strong> B1</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-        <h2 class="section-title">Über mich</h2>
-
-        <div class="about-grid">
-
-            <div class="about-text">
-
-                <h3>
-                    Mein beruflicher Weg
-                </h3>
-
+        <!-- ================= PROJEKT ================= -->
+        <section id="projekt">
+            <h2>Projekt</h2>
+            <div class="project">
+                <h3>Portfolio-Website</h3>
                 <p>
-
-                   Schon früh entwickelte ich großes Interesse an Technik,
-Organisation und der Zusammenarbeit mit Menschen.
-Während meiner beruflichen Laufbahn als Unternehmer,
-Teamleiter und Praktikant in verschiedenen Bereichen
-konnte ich Verantwortungsbewusstsein, Teamfähigkeit,
-analytisches Denken und eine strukturierte Arbeitsweise entwickeln.
-
+                    Diese Website habe ich als eigenes Projekt mit HTML, CSS und JavaScript umgesetzt.
+                    Sie kommt ohne Framework aus, passt sich an Smartphone und Desktop an und lädt keine
+                    Schriften oder Skripte von fremden Servern. Den Code verwalte ich mit Git, veröffentlicht
+                    wird die Seite über GitHub Pages. Die Dokumentation erklärt Aufbau und Funktionsweise.
                 </p>
-
-                <p>
-
-                   Ich bin offen für neue Herausforderungen und freue mich darauf,
-mich in einem modernen Unternehmen weiterzuentwickeln.
-Mein Ziel ist es, langfristig Verantwortung zu übernehmen,
-mich kontinuierlich weiterzubilden und einen wertvollen Beitrag
-zum Erfolg meines zukünftigen Arbeitgebers zu leisten.
-
-                </p>
-
+                <a href="https://github.com/Eskandar-Setti/portfolio">Code und Dokumentation auf GitHub</a>
             </div>
+        </section>
 
-            <div class="about-cards">
+        <!-- ================= ZERTIFIKATE ================= -->
+        <section id="zertifikate">
+            <h2>Zertifikate</h2>
 
-                <div class="info-card">
+            <h3>IT</h3>
+            <ul class="certificates">
+                <li>
+                    <div>
+                        <h4>Operating Systems Basics</h4>
+                        <p>Cisco Networking Academy, Juli 2026</p>
+                    </div>
+                    <a href="files/Operating%20Systems%20Basics.pdf" aria-label="Zertifikat Operating Systems Basics als PDF">PDF ansehen</a>
+                </li>
+            </ul>
 
-                    <i class="fa-solid fa-location-dot"></i>
+            <h3>Deutsch</h3>
+            <ul class="certificates">
+                <li>
+                    <div>
+                        <h4>Goethe-Zertifikat B2: Module Lesen, Hören und Sprechen</h4>
+                        <p>Goethe-Institut Tunis, Dezember 2019 und September 2020</p>
+                    </div>
+                    <a href="files/B2.pdf" aria-label="Goethe-Zertifikat B2 als PDF">PDF ansehen</a>
+                </li>
+                <li>
+                    <div>
+                        <h4>telc Deutsch B1</h4>
+                        <p>telc, Prüfung im Dezember 2025</p>
+                    </div>
+                    <a href="files/B1.pdf" aria-label="Zertifikat telc Deutsch B1 als PDF">PDF ansehen</a>
+                </li>
+            </ul>
 
-                    <h4>Wohnort</h4>
+            <h3>Organisation und Kommunikation</h3>
+            <ul class="certificates">
+                <li>
+                    <div>
+                        <h4>Business Analysis &amp; Process Management</h4>
+                        <p>Coursera, Onlineprojekt, Juli 2026</p>
+                    </div>
+                    <a href="files/Business%20Analysis%20%26%20Process%20Management.pdf" aria-label="Zertifikat Business Analysis and Process Management als PDF">PDF ansehen</a>
+                </li>
+                <li>
+                    <div>
+                        <h4>Introduction to CRM with HubSpot</h4>
+                        <p>Coursera, Onlineprojekt, Juli 2026</p>
+                    </div>
+                    <a href="files/CRM%20with%20HubSpot.pdf" aria-label="Zertifikat Introduction to CRM with HubSpot als PDF">PDF ansehen</a>
+                </li>
+                <li>
+                    <div>
+                        <h4>The Complete Leadership Toolkit: From Conflict to Vision</h4>
+                        <p>Udemy, Onlinekurs, 7,5 Stunden, Juli 2026</p>
+                    </div>
+                    <a href="files/From%20Conflict%20to%20vision.pdf" aria-label="Zertifikat The Complete Leadership Toolkit als PDF">PDF ansehen</a>
+                </li>
+            </ul>
+        </section>
 
-                    <p>Nabeul, Tunesien</p>
+        <!-- ================= ERFAHRUNG ================= -->
+        <section id="erfahrung">
+            <h2>Berufserfahrung</h2>
 
+            <article class="job">
+                <p class="job-date">April 2024 bis heute</p>
+                <div class="job-text">
+                    <h3>Geschäftsführer</h3>
+                    <p class="job-company">Casanova System, Nabeul, Tunesien</p>
+                    <p>Vermietung von Booten für private Veranstaltungen.</p>
+                    <ul>
+                        <li>Leitung des Unternehmens und Organisation der Bootsveranstaltungen</li>
+                        <li>Betreuung der Kunden und Kommunikation mit Geschäftspartnern</li>
+                        <li>Umsetzung von Marketingmaßnahmen</li>
+                    </ul>
+                    <a href="https://www.instagram.com/casanovasystem.tn" target="_blank" rel="noopener">Casanova System auf Instagram</a>
                 </div>
+                <img src="images/casanova.jpg" width="660" height="500" loading="lazy" alt="Gäste auf dem Deck eines Segelboots auf dem Meer">
+            </article>
 
-                <div class="info-card">
-
-                    <i class="fa-solid fa-language"></i>
-
-                    <h4>Deutsch</h4>
-
-                    <p>B2 Niveau</p>
-
+            <article class="job">
+                <p class="job-date">Januar 2023 bis heute</p>
+                <div class="job-text">
+                    <h3>Logistikkoordinator</h3>
+                    <p class="job-company">Electro Setti, Nabeul, Tunesien</p>
+                    <p>Familienunternehmen für Veranstaltungstechnik und Audiovermietung.</p>
+                    <ul>
+                        <li>Koordination von Lager, Beständen und Lieferungen</li>
+                        <li>Kommunikation mit Lieferanten und Kunden</li>
+                        <li>Unterstützung bei Beschaffung und Auftragsabwicklung</li>
+                        <li>Optimierung logistischer Prozesse</li>
+                    </ul>
+                    <a href="https://electrositty-tn.vercel.app/" target="_blank" rel="noopener">Website von Electro Setti</a>
                 </div>
+                <img src="images/electro-setti.jpg" width="800" height="493" loading="lazy" alt="Beleuchtete Konzertbühne mit Publikum">
+            </article>
 
-                <div class="info-card">
-
-                    <i class="fa-solid fa-briefcase"></i>
-
-                    <h4>Status</h4>
-
-                    <p>Suche nach einer Ausbildung</p>
-
+            <article class="job">
+                <p class="job-date">Januar bis April 2026</p>
+                <div class="job-text">
+                    <h3>Praktikant, Kälte-, Klima- und Sanitärtechnik</h3>
+                    <p class="job-company">Mahdi Boutiti, Beni Khiar, Tunesien</p>
+                    <p>Mitarbeit bei Installation, Wartung und Instandhaltung von Klima-, Heizungs- und Kühlsystemen.</p>
                 </div>
+            </article>
 
-                <div class="info-card">
-
-                    <i class="fa-solid fa-laptop-code"></i>
-
-                    <h4>Karriereziel</h4>
-
-                    <p>Ausbildung in Deutschland</p>
-
+            <article class="job">
+                <p class="job-date">Januar bis April 2026</p>
+                <div class="job-text">
+                    <h3>Praktikant, Verwaltung</h3>
+                    <p class="job-company">Praxis Dr. Dbouha Kbedimellah, Beni Khiar, Tunesien</p>
+                    <p>Unterstützung des Praxisteams in der Verwaltung und im täglichen Kontakt mit Patientinnen und Patienten.</p>
                 </div>
+            </article>
+        </section>
 
-            </div>
+        <!-- ================= BILDUNG ================= -->
+        <section id="bildung">
+            <h2>Bildung und Engagement</h2>
 
-        </div>
-
-    </section>
-
-    <!-- ================= AUSBILDUNG ================= -->
-
-<section class="education" id="education">
-
-    <h2 class="section-title">
-
-        Ausbildung
-
-    </h2>
-
-    <div class="education-container">
-
-        <div class="education-card">
-
-            <i class="fa-solid fa-building-columns"></i>
-
-            <h3>
-
-                Betriebswirtschaftslehre
-
-            </h3>
-
-            <h4>
-
-                Higher Institute of Technological Studies
-
-            </h4>
-
-            <span>
-
-                2019 – 2021
-
-            </span>
-
-            <p>
-
-                Nabeul, Tunesien
-
-            </p>
-
-        </div>
-
-        <div class="education-card">
-
-            <i class="fa-solid fa-school"></i>
-
-            <h3>
-
-                Technisches Abitur
-
-            </h3>
-
-            <h4>
-
-                Fachrichtung Technik
-
-            </h4>
-
-            <span>
-
-                2015 – 2019
-
-            </span>
-
-            <p>
-
-                Nabeul, Tunesien
-
-            </p>
-
-        </div>
-
-       
-
-    </div>
-
-</section>
-
-        <!-- ================= BERUFSERFAHRUNG ================= -->
-<!-- ================= BERUFSERFAHRUNG ================= -->
-
-<section class="experience" id="experience">
-
-    <h2 class="section-title">Berufserfahrung</h2>
-
-    <p class="section-description">
-        Durch meine beruflichen und praktischen Erfahrungen konnte ich Verantwortung übernehmen,
-        Teams koordinieren und wertvolle Kenntnisse in verschiedenen Branchen sammeln.
-        Diese Erfahrungen haben meine organisatorischen Fähigkeiten, meine Kommunikationskompetenz
-        und meine Teamfähigkeit nachhaltig gestärkt.
-    </p>
-
-    <div class="experience-grid">
-
-        <!-- Casanova -->
-        <div class="experience-card">
-
-            <span class="date-badge">2024 – Heute</span>
-
-            <div class="company-header">
-                <img src="images/casanova.png" alt="Casanova System">
-
-                <div>
-                    <h3>Casanova System</h3>
-                    <h4>CEO & Gründer</h4>
+            <article class="job">
+                <p class="job-date">2019 bis 2021</p>
+                <div class="job-text">
+                    <h3>Studium Betriebswirtschaftslehre, 1. Studienjahr</h3>
+                    <p class="job-company">Hochschulinstitut für Technologische Studien, Nabeul, Tunesien</p>
                 </div>
-            </div>
+            </article>
 
-            <p>
-                Digitale Plattform für exklusive Boots- und Yachtveranstaltungen.
-                Verantwortlich für Unternehmensführung, Kundenmanagement,
-                Marketing und die Entwicklung digitaler Dienstleistungen.
-            </p>
-
-         
-            <div class="tags">
-                <span>Leadership</span>
-                <span>Management</span>
-                <span>Innovation</span>
-                <span>Entrepreneurship</span>
-            </div>
-
-            <a href="https://www.instagram.com/casanovasystem.tn"
-                target="_blank"
-                class="experience-btn">
-                <i class="fa-solid fa-globe"></i>
-                Website
-            </a>
-
-        </div>
-
-        <!-- Electro Setti -->
-
-        <div class="experience-card">
-
-            <span class="date-badge">2023 – Heute</span>
-
-            <div class="company-header">
-
-                <img src="images/sittym.png" alt="Electro Setti">
-
-                <div>
-                    <h3>Electro Setti</h3>
-                    <h4>Teamleiter & Logistikkoordinator</h4>
+            <article class="job">
+                <p class="job-date">2015 bis 2019</p>
+                <div class="job-text">
+                    <h3>Abitur, Fachrichtung Technik</h3>
+                    <p class="job-company">Gymnasium, Nabeul, Tunesien</p>
                 </div>
+            </article>
 
-            </div>
-
-            <p>
-                Familienunternehmen im Bereich Veranstaltungstechnik,
-                Audiovermietung und Eventorganisation.
-                Verantwortlich für Logistik, Lagerverwaltung,
-                Kundenkommunikation und Teamkoordination.
-            </p>
-
-       
-
-            <div class="tags">
-                <span>Logistik</span>
-                <span>Organisation</span>
-                <span>Teamarbeit</span>
-                <span>Eventtechnik</span>
-            </div>
-
-            <a href="https://electrositty-tn.vercel.app/"
-                target="_blank"
-                class="experience-btn">
-                <i class="fa-solid fa-globe"></i>
-                Website
-            </a>
-
-        </div>
-
-        <!-- Praktikum 1 -->
-
-        <div class="experience-card">
-
-            <span class="date-badge">01.01.2026 – 30.04.2026</span>
-
-            <div class="company-header">
-
-                <div>
-                    <h3>Mahdi Boutiti</h3>
-                    <h4>Praktikant – Kälte-, Klima- und Sanitärtechnik</h4>
-                    <small>Beni Khiar, Nabeul, Tunesien</small>
+            <article class="job">
+                <p class="job-date">2015 bis 2019</p>
+                <div class="job-text">
+                    <h3>Aktives Mitglied, Junior Chamber International</h3>
+                    <p class="job-company">JCI Nabeul, Tunesien</p>
+                    <p>Mitarbeit an sozialen und gemeinnützigen Projekten, Organisation von Veranstaltungen und lokalen Initiativen.</p>
                 </div>
-
-            </div>
-
-            <p>
-                Praktische Mitarbeit bei der Installation,
-                Wartung und Instandhaltung von Klima-,
-                Heizungs- und Kühlsystemen.
-            </p>
-
-           
-
-            <div class="tags">
-                <span>Technik</span>
-                <span>Wartung</span>
-                <span>Teamarbeit</span>
-                <span>Klimatechnik</span>
-            </div>
-
-        </div>
-
-        <!-- Praktikum 2 -->
-
-        <div class="experience-card">
-
-            <span class="date-badge">01.01.2026 – 30.04.2026</span>
-
-            <div class="company-header">
-
-                <div>
-                    <h3>Praxis Dr. Dbouha Kbedimellah</h3>
-                    <h4>Praktikant – Verwaltungsmanagement</h4>
-                    <small>Beni Khiar, Nabeul, Tunesien</small>
-                </div>
-
-            </div>
-
-            <p>
-                Unterstützung des Praxisteams im administrativen Bereich
-                sowie im täglichen Kontakt mit Patientinnen und Patienten.
-            </p>
-
-            
-
-            <div class="tags">
-                <span>Verwaltung</span>
-                <span>Organisation</span>
-                <span>Kommunikation</span>
-                <span>Teamarbeit</span>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-    <!-- ================= KOMPETENZEN ================= -->
-
-    <section class="skills" id="skills">
-
-        <h2 class="section-title">
-
-            Kompetenzen
-
-        </h2>
-
-        <!-- Technische Kompetenzen -->
-
-        <div class="skill-category">
-
-            <h3>
-
-                💻 Technische Kompetenzen
-
-            </h3>
-
-            <div class="skills-container">
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-html5"></i>
-                    <span>HTML5</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-css3-alt"></i>
-                    <span>CSS3</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-js"></i>
-                    <span>JavaScript</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-git-alt"></i>
-                    <span>Git</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-brands fa-github"></i>
-                    <span>GitHub</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-code"></i>
-                    <span>VS Code</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-desktop"></i>
-                    <span>Windows</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-network-wired"></i>
-                    <span>Netzwerkgrundlagen</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-file-word"></i>
-                    <span>Microsoft Office</span>
-                </div>
-
-            </div>
-
-        </div>
-
-        <!-- Berufliche Kompetenzen -->
-
-        <div class="skill-category">
-
-            <h3>
-
-                🤝 Berufliche Kompetenzen
-
-            </h3>
-
-            <div class="skills-container">
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-users"></i>
-                    <span>Teamführung</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-people-group"></i>
-                    <span>Teamarbeit</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-comments"></i>
-                    <span>Kommunikation</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-lightbulb"></i>
-                    <span>Problemlösung</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-list-check"></i>
-                    <span>Organisation</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-chart-line"></i>
-                    <span>Analytisches Denken</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-user-tie"></i>
-                    <span>Kundenbetreuung</span>
-                </div>
-
-                <div class="skill-card">
-                    <i class="fa-solid fa-boxes-stacked"></i>
-                    <span>Logistikkoordination</span>
-                </div>
-
-            </div>
-
-        </div>
-
-        <!-- Sprachkenntnisse -->
-
-        <div class="skill-category">
-
-            <h3>
-
-                🌍 Sprachkenntnisse
-
-            </h3>
-
-            <div class="languages">
-
-                <div class="language">
-                    <span>🇩🇪 Deutsch</span>
-                    <strong>B2</strong>
-                </div>
-
-                <div class="language">
-                    <span>🇬🇧 Englisch</span>
-                    <strong>C1</strong>
-                </div>
-
-                <div class="language">
-                    <span>🇫🇷 Französisch</span>
-                    <strong>B1</strong>
-                </div>
-
-                <div class="language">
-                    <span>🇹🇳 Arabisch</span>
-                    <strong>Muttersprache</strong>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- ================= PERSÖNLICHE STÄRKEN ================= -->
-
-    <section class="strengths">
-
-        <h2 class="section-title">
-
-            Persönliche Stärken
-
-        </h2>
-
-        <div class="strengths-container">
-
-            <div class="strength">
-                <i class="fa-solid fa-check"></i>
-                <span>Unternehmerisches Denken</span>
-            </div>
-
-            <div class="strength">
-                <i class="fa-solid fa-check"></i>
-                <span>Eigeninitiative</span>
-            </div>
-
-            <div class="strength">
-                <i class="fa-solid fa-check"></i>
-                <span>Schnelle Auffassungsgabe</span>
-            </div>
-
-            <div class="strength">
-                <i class="fa-solid fa-check"></i>
-                <span>Kontinuierliche Weiterbildung</span>
-            </div>
-
-            <div class="strength">
-                <i class="fa-solid fa-check"></i>
-                <span>Verantwortungsbewusstsein</span>
-            </div>
-
-            <div class="strength">
-                <i class="fa-solid fa-check"></i>
-                <span>Analytisches Denken</span>
-            </div>
-
-            <div class="strength">
-                <i class="fa-solid fa-check"></i>
-                <span>Anpassungsfähigkeit</span>
-            </div>
-
-            <div class="strength">
-                <i class="fa-solid fa-check"></i>
-                <span>Lernbereitschaft</span>
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-<!-- ================= KONTAKT ================= -->
-
-<section class="contact" id="contact">
-
-    <h2 class="section-title">
-
-        Kontakt
-
-    </h2>
-
-    <p class="section-description">
-
-        Ich freue mich darauf, Teil Ihres Teams zu werden.
-        Bei Fragen oder Interesse an meiner Bewerbung können Sie mich jederzeit kontaktieren.
-
-    </p>
-
-    <div class="contact-grid">
-
-        <div class="contact-card">
-
-            <i class="fa-solid fa-envelope"></i>
-
-            <h3>E-Mail</h3>
-
-            <p>eskandarsetti@gmail.com</p>
-
-            <a href="mailto:eskandarsetti@gmail.com">
-
-                Nachricht senden
-
-            </a>
-
-        </div>
-
-        <div class="contact-card">
-
-            <i class="fa-brands fa-linkedin"></i>
-
-            <h3>LinkedIn</h3>
-
-            <p>Mein berufliches Profil</p>
-
-            <a href="https://www.linkedin.com/in/eskandar-setti-809524422/"
-                target="_blank">
-
-                Profil öffnen
-
-            </a>
-
-        </div>
-
-        <div class="contact-card">
-
-            <i class="fa-brands fa-github"></i>
-
-            <h3>GitHub</h3>
-
-            <p>Meine Projekte</p>
-
-            <a href="https://github.com/eskandersetti-arch"
-                target="_blank">
-
-                Repository ansehen
-
-            </a>
-
-        </div>
-
-        <div class="contact-card">
-
-            <i class="fa-brands fa-whatsapp"></i>
-
-            <h3>WhatsApp</h3>
-
-            <p>+216 53 308 760</p>
-
-            <a href="https://wa.me/21653308760"
-                target="_blank">
-
-                Jetzt schreiben
-
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ================= FOOTER ================= -->
-
-<footer>
-
-    <div class="footer-content">
-
-        <h3>
-
-            Eskander Setti
-
-        </h3>
-
-        <p>
-
-            Angehender Ausbildung • Berufseinsteiger • Unternehmer
-
-        </p>
-
-        <div class="footer-icons">
-
-            <a href="https://github.com/eskandersetti-arch"
-                target="_blank">
-
-                <i class="fab fa-github"></i>
-
-            </a>
-
-            <a href="https://www.linkedin.com/in/eskandar-setti-809524422/"
-                target="_blank">
-
-                <i class="fab fa-linkedin"></i>
-
-            </a>
-
-            <a href="mailto:eskandarsetti@gmail.com">
-
-                <i class="fa-solid fa-envelope"></i>
-
-            </a>
-
-            <a href="https://wa.me/21653308760">
-
-                <i class="fab fa-whatsapp"></i>
-
-            </a>
-
-        </div>
-
-        <p class="copyright">
-
-            © 2026 Eskander Setti.
-            Alle Rechte vorbehalten.
-
-        </p>
-
-    </div>
-
-</footer>
-
-<script src="script.js"></script>
-
+            </article>
+        </section>
+
+        <!-- ================= KONTAKT ================= -->
+        <section class="contact" id="kontakt">
+            <h2>Kontakt</h2>
+            <p>Ich freue mich über Ihre Nachricht und über eine Einladung zum Vorstellungsgespräch.</p>
+            <ul class="contact-list">
+                <li><a href="mailto:eskandarsetti@gmail.com"><svg class="icon" aria-hidden="true"><use href="#icon-envelope"/></svg> eskandarsetti@gmail.com</a></li>
+                <li><a href="https://wa.me/21653308760" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> +216 53 308 760</a></li>
+                <li><a href="https://www.linkedin.com/in/eskandar-setti-809524422/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg> LinkedIn-Profil</a></li>
+                <li><a href="https://github.com/eskandersetti-arch" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg> GitHub-Profil</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year">2026</span> Eskandar Setti</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
