@@ -12,7 +12,7 @@ Persönliche Bewerbungswebsite für eine Ausbildung zum Fachinformatiker in Deut
 | Über mich | Kurze Vorstellung |
 | Kenntnisse | IT und Sprachen |
 | Berufserfahrung | Casanova System, Electro Setti, Praktikum in der Verwaltung |
-| Zertifikate | Cisco, Goethe-Institut, telc, Coursera und Udemy, jeweils als PDF |
+| Zertifikate | Cisco, Audinate, Goethe-Institut, telc, Coursera und Udemy, die meisten mit PDF |
 | Bildung und Engagement | Studium, Abitur, Junior Chamber International |
 | Projekt | Diese Website |
 | Kontakt | E-Mail, WhatsApp, LinkedIn, GitHub |
