@@ -63,6 +63,7 @@ Danach `index.html` im Browser öffnen. Eine Installation ist nicht nötig.
 
 - **Lebenslauf:** neue Datei unter dem gleichen Namen `files/cv.pdf` speichern
 - **Zertifikat:** PDF in `files/` ablegen und in `index.html` im Abschnitt `zertifikate` einen `<li>`-Eintrag kopieren und anpassen
+- **Gestaltung oder Skript:** nach jeder Änderung an `style.css` oder `script.js` in `index.html` die Zahl hinter `?v=` erhöhen. Sonst zeigen Browser noch die alte Datei aus dem Zwischenspeicher.
 - **Berufserfahrung:** in `index.html` einen `<article class="entry">` kopieren und anpassen
 
 GitHub Pages veröffentlicht die Änderungen, sobald sie im Hauptbranch sind. Das dauert meist wenige Minuten.
